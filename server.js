@@ -8,7 +8,7 @@ const authRoutes = require("./routes/authRoutes");
 const app = express();
 
 app.use(cors({
-    origin: ["http://localhost:5173"||'https://github.com/Fathima-naj/auth-backend.git']
+    origin: ["http://localhost:5173"||'https://authentication-destivia.vercel.app']
 }));
 
 app.use(express.json());
