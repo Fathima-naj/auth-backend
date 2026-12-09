@@ -8,7 +8,7 @@ const authRoutes = require("./routes/authRoutes");
 const app = express();
 
 app.use(cors({
-    origin: ["http://localhost:5173",'https://authentication-destivia.vercel.app']
+    origin: ["http://localhost:5173",'https://authentication-destivia.vercel.app','https://authentication-3mhc.vercel.app']
 }));
 
 app.use(express.json());
